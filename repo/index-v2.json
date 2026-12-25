@@ -1,0 +1,153 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "ColinkaMir"
+    },
+    "description": {
+      "en-US": "Apps by ColinkaMir, signed by the developer and built from https://github.com/ColinkaMir. Start with White Noise: one-button seamless noise for baby sleep."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "42de3dac76b4f04e31bc3e9c864265ebb7ffd0d4f07a46c781dcf007960e8151",
+        "size": 32565
+      }
+    },
+    "address": "https://colinkamir.github.io/fdroid/repo",
+    "timestamp": 1798218707000,
+    "categories": {
+      "Multimedia": {
+        "name": {
+          "en-US": "Multimedia"
+        }
+      }
+    }
+  },
+  "packages": {
+    "io.github.colinkamir.whitenoise": {
+      "metadata": {
+        "added": 1798218683000,
+        "categories": [
+          "Multimedia"
+        ],
+        "changelog": "https://github.com/ColinkaMir/white-noise/releases",
+        "issueTracker": "https://github.com/ColinkaMir/white-noise/issues",
+        "lastUpdated": 1798218683000,
+        "license": "MIT",
+        "sourceCode": "https://github.com/ColinkaMir/white-noise",
+        "webSite": "https://github.com/ColinkaMir/white-noise",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/io.github.colinkamir.whitenoise/en-US/phoneScreenshots/1.png",
+                "sha256": "b80e5e3dccbf1e82db0f9e86e78630c466af03f4862d46d029fd5f9094d23558",
+                "size": 112737
+              },
+              {
+                "name": "/io.github.colinkamir.whitenoise/en-US/phoneScreenshots/2.png",
+                "sha256": "ebe9680f0f2f86e027b0e9195dae3576dc6c066f19b467f1529364d03a28155c",
+                "size": 122651
+              },
+              {
+                "name": "/io.github.colinkamir.whitenoise/en-US/phoneScreenshots/3.png",
+                "sha256": "e2f6e506b0bc6693807e78f7228bf18db23e4565cd16764a01b65ab1ca418d7f",
+                "size": 120348
+              },
+              {
+                "name": "/io.github.colinkamir.whitenoise/en-US/phoneScreenshots/4.png",
+                "sha256": "db5bbecc3ce06958db9eceab0c0d399fd368d84701b58854690182dbb7994781",
+                "size": 114010
+              }
+            ],
+            "ru-RU": [
+              {
+                "name": "/io.github.colinkamir.whitenoise/ru-RU/phoneScreenshots/1.png",
+                "sha256": "0b066337a6532948523f008be8e495086af671cf133e03b3ce2e3c36e3656b8b",
+                "size": 117169
+              },
+              {
+                "name": "/io.github.colinkamir.whitenoise/ru-RU/phoneScreenshots/2.png",
+                "sha256": "6bafb3f191763b3bd8a36cd896550be8f7fa6861009830594f25d6065e2a545b",
+                "size": 126248
+              },
+              {
+                "name": "/io.github.colinkamir.whitenoise/ru-RU/phoneScreenshots/3.png",
+                "sha256": "b386a813d3db7740eaa68d137bb0b62e8cdf904d5513e2946479095ac7cf0757",
+                "size": 124737
+              },
+              {
+                "name": "/io.github.colinkamir.whitenoise/ru-RU/phoneScreenshots/4.png",
+                "sha256": "8257f8f10f6a0f9de8feb5f2f7508c9ce8ccbe81d5311726a94d9d18e6024561",
+                "size": 117527
+              }
+            ]
+          }
+        },
+        "authorName": "ColinkaMir",
+        "name": {
+          "en-US": "White Noise",
+          "ru-RU": "Белый шум"
+        },
+        "summary": {
+          "en-US": "One-button white noise for baby sleep: seamless, smooth fade, plays screen-off",
+          "ru-RU": "Белый шум для сна малыша: одна кнопка, без стыка, плавное включение"
+        },
+        "description": {
+          "en-US": "<p>A white noise app made for a baby's sleep. One big button: tap to start, tap again to stop.</p>\n\n<p>The noise is generated live on the phone, so it never ends and has no loop seam. The volume rises slowly when you start and falls slowly when you stop, so nothing jolts a sleeping child.</p>\n\n<p><b>Features</b></p>\n<ul>\n<li>One big button, nothing else in the way</li>\n<li>Smooth fade in (3 to 60 seconds) and fade out (1 to 30 seconds)</li>\n<li>Seven sounds from bright to dark: White, Soft, Pink, Warm, Brown, Deep, Rumble. Switching crossfades while it plays</li>\n<li>Keeps playing with the screen off, for as long as you need</li>\n<li>Lock screen controls and a Quick Settings tile: start or stop without unlocking the phone</li>\n<li>Quiets down during a phone call and resumes after</li>\n<li>Light and dark theme</li>\n<li>15 languages, follows the system language</li>\n</ul>\n\n<p><b>Private by design.</b> The app has no internet permission, no ads, no analytics and no account. Nothing leaves the phone.</p>\n",
+          "ru-RU": "<p>Белый шум для сна малыша. Одна большая кнопка: нажал — шум пошёл, нажал ещё раз — выключился.</p>\n\n<p>Шум генерируется прямо в телефоне, поэтому он не кончается и в нём нет стыка, как в зацикленной записи. Громкость нарастает плавно при включении и так же плавно затихает при выключении: спящего ребёнка ничего не дёрнет.</p>\n\n<p><b>Возможности</b></p>\n<ul>\n<li>Одна большая кнопка, ничего лишнего</li>\n<li>Плавное нарастание (от 3 до 60 секунд) и затухание (от 1 до 30 секунд)</li>\n<li>Семь звуков от светлого к тёмному: белый, мягкий, розовый, тёплый, бурый, глубокий, гул. Переключаются плавно прямо во время игры</li>\n<li>Играет с выключенным экраном сколько нужно</li>\n<li>Кнопка на экране блокировки и плитка в шторке: включить и выключить, не разблокируя телефон</li>\n<li>Затихает на время звонка и потом возвращается</li>\n<li>Светлая и тёмная тема</li>\n<li>15 языков, язык берётся из системы</li>\n</ul>\n\n<p><b>Приватность.</b> У приложения нет доступа в интернет, нет рекламы, аналитики и аккаунтов. Ничего не уходит с телефона.</p>\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/io.github.colinkamir.whitenoise/en-US/icon_8ih4gr7b73N1FxCsAeTLwhHvfBtMqjXDgc3Gros6VzY=.png",
+            "sha256": "f2287882bedbef73751710ac01e4cbc211ef7c1b4caa35c381cdc6ae8b3a5736",
+            "size": 32539
+          },
+          "ru-RU": {
+            "name": "/io.github.colinkamir.whitenoise/ru-RU/icon_8ih4gr7b73N1FxCsAeTLwhHvfBtMqjXDgc3Gros6VzY=.png",
+            "sha256": "f2287882bedbef73751710ac01e4cbc211ef7c1b4caa35c381cdc6ae8b3a5736",
+            "size": 32539
+          }
+        },
+        "preferredSigner": "5ab217392c0ea85c23f847c79542f3035875ce3fb72f7f3124266c8d50ed6c13"
+      },
+      "versions": {
+        "0d1f20773800ff41db6052eedc06e6e4a1c20c6969c3e0043d73ffcc4b3a2cc4": {
+          "added": 1798218683000,
+          "file": {
+            "name": "/WhiteNoise-1.4.apk",
+            "sha256": "0d1f20773800ff41db6052eedc06e6e4a1c20c6969c3e0043d73ffcc4b3a2cc4",
+            "size": 2103085
+          },
+          "manifest": {
+            "versionName": "1.4",
+            "versionCode": 5,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "5ab217392c0ea85c23f847c79542f3035875ce3fb72f7f3124266c8d50ed6c13"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

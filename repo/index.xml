@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="ColinkaMir" pubkey="308204f8308202e0a003020102020900fa5796694dfbb1f1300d06092a864886f70d01010b050030293110300e060355040b1307462d44726f6964311530130603550403130c6636306537363061636131313020170d3236313232353137313031325a180f32303534303531323137313031325a30293110300e060355040b1307462d44726f6964311530130603550403130c66363065373630616361313130820222300d06092a864886f70d01010105000382020f003082020a0282020100c30220d92324ff00a27b757872ff3f29df39c3152f9b9cba9f0b6be791618f30148f4120c5c7d35d5aa45ec2d224053fd782b7909133ce725916a0f55f2edf58b49cd2d3c05b0540937034a014afb373ff2f3bd9095026c0c1021becf92716cea01c88424e1d6e2b0c1f2ddd5b006c6c8f7136fbdf128bcbf877dd0a6a39370a7af6c808909a860eff631c6414f28ee84c2786d563ba395df138680e261a225c62f3db7be73637798f6cc0af701916b239a936e387d49301cb991ff6af18e6139883dca74cf3bdf67f3385b07180a6d5e925c8640ff04542a1ac1cdedce2b2ed349436931f6c7c1415a395eb24eca026140989847a8837aa3e2b89fef79318530bbab64eaffdf954c51c3617bafa80c439701812c19b33bd461ad2f0650aec5af56aec8647d048d916a0c09873c914cc8ee52ccf59d2a2f3d018a711f9df8cf6491575c414c4746d851d50467fa8be18c55d0291a886a57efc1ba184bf3c418b39aff3bdda86fc93cb47752a1ddc0e47e76ec5989e37a801befb4d31302127d6d32886f43824ac6e41b32f9ef7b1e170e3fa13b39d893ef04f6b41336c25c6401802ce1683be81989246e3ff425bc3d1beac1f446bfb65f273879dddf2fa709d16d0f96bbd0518255bea34575fe2fcda1db714489c3b776ae515aede335bd8010f20dcb904b495027f7d4fbad316a26552087abb30fb981f8c69ca189992708b0203010001a321301f301d0603551d0e041604143d76da00d05d02a8a032d3950e820b40fc216e6a300d06092a864886f70d01010b0500038202010042250eb4f2c48d63862c6ef6b5d6359cbed3e1493645d6dd92e8c77b218f9485315bccb52bbc331a63a9952158369c35faf33bfdf6b9807713c6a38acd26197a8cb0fedab7706803f71bcaaa91f6ea0d0f646e34896441e3dae2047f9e5b31c0c95b3d3ca3c354f69273c7209550ff000d3660785fc4dc724aab1d53a611cbc740651804ce85a87c91d15fc20b9342fea5a277e0d243f448182d36ffa30873132cb1ba8deef37935ac93c39a5c0b31d8ca7a6369fe0e6333e0d6a6fa9366c9e3c8f460bcab0d6fd8974d4890d61fef8d74af69cf1a68a980d8ea631e80aa428e3c5c2ed1c3ad9d954b57fa1f567bd878660f3c4746f7f637df56da0f949126b4b14410dc3096edb5217d20da2472d028c025e10e09e9eb0e863e4c09394a518048804ff0a0175e4db72498110e08dce14b4753824ca342fd62019549f25790b58e9eb2ecb656fb4f675af93b81958118d6d1239d5f07bdb3cfbe3d0280f92b65ce0269c6daef297b0a294f54ac20c8b3363dd998a12b5ffe2a9f771b0d6528a836e0576d7b9ccd6368e23bca705caa9c619626a8b5d9d6edea7d1b1e885198d5e02e80f741adbab32c321ab9200485bedb6e58bf92128c3b6e6dc93e6732f4000326d02140fc2202f4e88a262a55ebc978f326c339211e824590eef6abe6858270a4e7ddf3928ef8998c7d60d84b44b62bbe2c8ffd189b753dc49c5d7daa44c8" timestamp="1798218707" url="https://colinkamir.github.io/fdroid/repo" version="20002">
+		<description>Apps by ColinkaMir, signed by the developer and built from https://github.com/ColinkaMir. Start with White Noise: one-button seamless noise for baby sleep.</description>
+	</repo>
+	<application id="io.github.colinkamir.whitenoise">
+		<id>io.github.colinkamir.whitenoise</id>
+		<added>2026-12-25</added>
+		<lastupdated>2026-12-25</lastupdated>
+		<name>White Noise</name>
+		<summary>One-button white noise for baby sleep: seamless, smooth fade, plays screen-off</summary>
+		<desc>&lt;p&gt;A white noise app made for a baby's sleep. One big button: tap to start, tap again to stop.&lt;/p&gt;
+
+&lt;p&gt;The noise is generated live on the phone, so it never ends and has no loop seam. The volume rises slowly when you start and falls slowly when you stop, so nothing jolts a sleeping child.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Features&lt;/b&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;One big button, nothing else in the way&lt;/li&gt;
+&lt;li&gt;Smooth fade in (3 to 60 seconds) and fade out (1 to 30 seconds)&lt;/li&gt;
+&lt;li&gt;Seven sounds from bright to dark: White, Soft, Pink, Warm, Brown, Deep, Rumble. Switching crossfades while it plays&lt;/li&gt;
+&lt;li&gt;Keeps playing with the screen off, for as long as you need&lt;/li&gt;
+&lt;li&gt;Lock screen controls and a Quick Settings tile: start or stop without unlocking the phone&lt;/li&gt;
+&lt;li&gt;Quiets down during a phone call and resumes after&lt;/li&gt;
+&lt;li&gt;Light and dark theme&lt;/li&gt;
+&lt;li&gt;15 languages, follows the system language&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;b&gt;Private by design.&lt;/b&gt; The app has no internet permission, no ads, no analytics and no account. Nothing leaves the phone.&lt;/p&gt;
+</desc>
+		<license>MIT</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web>https://github.com/ColinkaMir/white-noise</web>
+		<source>https://github.com/ColinkaMir/white-noise</source>
+		<tracker>https://github.com/ColinkaMir/white-noise/issues</tracker>
+		<changelog>https://github.com/ColinkaMir/white-noise/releases</changelog>
+		<author>ColinkaMir</author>
+		<marketversion></marketversion>
+		<marketvercode>5</marketvercode>
+		<package>
+			<version>1.4</version>
+			<versioncode>5</versioncode>
+			<apkname>WhiteNoise-1.4.apk</apkname>
+			<hash type="sha256">0d1f20773800ff41db6052eedc06e6e4a1c20c6969c3e0043d73ffcc4b3a2cc4</hash>
+			<size>2103085</size>
+			<sdkver>29</sdkver>
+			<targetSdkVersion>35</targetSdkVersion>
+			<added>2026-12-25</added>
+			<sig>673c7a343590f2a0007a0e1a4860a231</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,POST_NOTIFICATIONS,WAKE_LOCK</permissions>
+		</package>
+	</application>
+</fdroid>

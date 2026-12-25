@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ColinkaMir F-Droid repo</title>
+<style>
+  :root { --bg:#FAF9F5; --card:#F0EEE6; --text:#141413; --muted:#73726C; --accent:#D97757; --border:#E8E6DC; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#262624; --card:#30302E; --text:#F0EEE6; --muted:#9C9A92; --accent:#5A9BEA; --border:#3E3E3A; } }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 16px; }
+  h1 { font-family:Georgia,serif; font-weight:400; font-size:32px; margin:0 0 8px; }
+  p.lead { color:var(--muted); margin:0 0 32px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; margin-bottom:16px; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:10px 18px; border-radius:999px; font-weight:600; }
+  code { word-break:break-all; font-size:13px; color:var(--muted); }
+  .app { display:flex; gap:16px; align-items:center; }
+  .app img { width:64px; height:64px; border-radius:14px; }
+  .qr { background:#fff; padding:8px; border-radius:12px; width:200px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>ColinkaMir F-Droid repo</h1>
+  <p class="lead">Open-source apps, signed by the developer. Add this repo to F-Droid, Droid-ify or Neo Store and get updates automatically.</p>
+
+  <div class="card">
+    <p><a class="btn" href="fdroidrepos://colinkamir.github.io/fdroid/repo?fingerprint=6906ACD99F37AECAD3112E5000C12FB38071FCCBD12836D49FF9EB7C7056304A">Add to F-Droid</a></p>
+    <p>Or scan with the phone, or add the address manually in your F-Droid client (Settings → Repositories → +):</p>
+    <img class="qr" src="qr.png" alt="QR code with the repository address">
+    <p><code>https://colinkamir.github.io/fdroid/repo?fingerprint=6906ACD99F37AECAD3112E5000C12FB38071FCCBD12836D49FF9EB7C7056304A</code></p>
+  </div>
+
+  <div class="card app">
+    <img src="repo/icons/icon.png" alt="">
+    <div>
+      <strong>White Noise</strong><br>
+      One-button white noise for baby sleep: seamless, smooth fade in and out, plays with the screen off.<br>
+      <a href="https://github.com/ColinkaMir/white-noise">Source and details</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

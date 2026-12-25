@@ -1,0 +1,35 @@
+{
+  "/etc/issue.net": "Ubuntu 22.04.5 LTS",
+  "antiFeatures": {},
+  "apksigner": "/opt/android-sdk/build-tools/35.0.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/fdroid/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798218708935,
+  "failedBuilds": {},
+  "jarsigner": "/opt/java/openjdk/bin/jarsigner",
+  "keytool": "/opt/java/openjdk/bin/keytool",
+  "needsUpdate": [
+    "io.github.colinkamir.whitenoise"
+  ],
+  "noPackages": [
+    "io.github.colinkamir.whitenoise"
+  ],
+  "noUpdateCheck": [
+    "io.github.colinkamir.whitenoise"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1798218707088,
+    "index.make repo": 1798218707095,
+    "prepare_apps repo": 1798218707090,
+    "process_apks": 1798218707088,
+    "read_added_date_from_all_apks": 1798218707090,
+    "remove_apks": 1798218707089,
+    "scan_repo_files": 1798218707089
+  },
+  "startTimestamp": 1798218707000,
+  "subcommand": "update"
+}
